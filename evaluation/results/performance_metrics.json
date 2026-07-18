@@ -1,0 +1,34 @@
+{
+  "methodology": {
+    "timer": "process.hrtime.bigint() (nanosecond resolution, converted to ms)",
+    "warm_up": "One untimed call per function before timing begins (JIT warm-up)",
+    "environment": {
+      "node_version": "v24.14.0",
+      "platform": "win32"
+    },
+    "generated_at": "2026-07-18T08:43:11.743Z"
+  },
+  "classification": {
+    "description": "classify() timed individually over all 200 rows in complaints_dataset.csv",
+    "average_ms": 0.1687,
+    "minimum_ms": 0.0207,
+    "maximum_ms": 24.1979,
+    "std_dev_ms": 1.7048,
+    "sample_count": 200
+  },
+  "duplicate_detection": {
+    "description": "findDuplicate() timed individually over all 100 pairs in duplicate_dataset.csv",
+    "average_ms": 0.0519,
+    "minimum_ms": 0.0205,
+    "maximum_ms": 0.5489,
+    "std_dev_ms": 0.0649,
+    "sample_count": 100
+  },
+  "total_processing": {
+    "description": "Sum of average classification time + average duplicate detection time (models one complaint submission going through both stages)",
+    "average_ms": 0.2206,
+    "minimum_ms": 0.0412,
+    "maximum_ms": 24.7468,
+    "std_dev_ms": 1.706
+  }
+}

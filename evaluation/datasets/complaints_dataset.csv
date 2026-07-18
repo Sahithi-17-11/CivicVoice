@@ -1,0 +1,202 @@
+complaint_id,description,latitude,longitude,actual_department
+C0001,"Heavy rain has washed away part of the road in Vivekananda Nagar, vehicles are struggling to pass.",17.446362,78.519203,Roads Department
+C0002,The road divider near New Township is broken and traffic is becoming unsafe.,17.474499,78.574655,Roads Department
+C0003,The road surface near Vivekananda Nagar is completely broken and needs repair.,17.445406,78.515174,Roads Department
+C0004,The footpath next to the road in Lotus Enclave is cracked and people keep tripping.,17.386109,78.546547,Roads Department
+C0005,The road surface near Sunrise Colony is completely broken and needs repair.,17.417805,78.48882,Roads Department
+C0006,The road near Riverside Layout has been damaged for weeks and needs urgent repair.,17.473821,78.608815,Roads Department
+C0007,The road surface near Old Market Area is completely broken and needs repair.,17.445783,78.608349,Roads Department
+C0008,A speed breaker near Om Shanti Colony was never marked with paint and is causing accidents.,17.417027,78.605508,Roads Department
+C0009,"Heavy rain has washed away part of the road in Lotus Enclave, vehicles are struggling to pass.",17.387488,78.545672,Roads Department
+C0010,The road divider near Lotus Enclave is broken and traffic is becoming unsafe.,17.385433,78.547219,Roads Department
+C0011,The road surface near Unity Enclave is completely broken and needs repair.,17.445156,78.579526,Roads Department
+C0012,The road surface near Housing Board Colony is completely broken and needs repair.,17.473284,78.517548,Roads Department
+C0013,The footpath next to the road in Industrial Estate is cracked and people keep tripping.,17.47489,78.548039,Roads Department
+C0014,A speed breaker near Sunrise Colony was never marked with paint and is causing accidents.,17.412927,78.486613,Roads Department
+C0015,The road divider near Silver Oaks is broken and traffic is becoming unsafe.,17.443846,78.54968,Roads Department
+C0016,The road near Silver Oaks has been damaged for weeks and needs urgent repair.,17.447619,78.54774,Roads Department
+C0017,The road surface near Lotus Enclave is completely broken and needs repair.,17.384251,78.544409,Roads Department
+C0018,A speed breaker near Sector 12 was never marked with paint and is causing accidents.,17.385291,78.575792,Roads Department
+C0019,The footpath next to the road in Sunrise Colony is cracked and people keep tripping.,17.416926,78.484041,Roads Department
+C0020,The road surface near Vijay Nagar is completely broken and needs repair.,17.387081,78.609462,Roads Department
+C0021,The road near Krishna Nagar has been damaged for weeks and needs urgent repair.,17.413671,78.576427,Roads Department
+C0022,The road surface near Model Colony is completely broken and needs repair.,17.444742,78.48695,Roads Department
+C0023,The road divider near Model Colony is broken and traffic is becoming unsafe.,17.446801,78.488872,Roads Department
+C0024,The road divider near Vijay Nagar is broken and traffic is becoming unsafe.,17.384405,78.607422,Roads Department
+C0025,The road surface near Sector 12 is completely broken and needs repair.,17.384551,78.573861,Roads Department
+C0026,A speed breaker near Unity Enclave was never marked with paint and is causing accidents.,17.44235,78.57409,Roads Department
+C0027,The road divider near Ashok Colony is broken and traffic is becoming unsafe.,17.387734,78.518136,Roads Department
+C0028,"Heavy rain has washed away part of the road in Sai Nagar, vehicles are struggling to pass.",17.475773,78.487095,Roads Department
+C0029,A speed breaker near Housing Board Colony was never marked with paint and is causing accidents.,17.475365,78.514071,Roads Department
+C0030,The footpath next to the road in Silver Heights is cracked and people keep tripping.,17.412559,78.516844,Roads Department
+C0031,The footpath next to the road in Housing Board Colony is cracked and people keep tripping.,17.475266,78.515887,Roads Department
+C0032,The road near Lotus Enclave has been damaged for weeks and needs urgent repair.,17.38395,78.548521,Roads Department
+C0033,The road surface near Industrial Estate is completely broken and needs repair.,17.477729,78.546509,Roads Department
+C0034,A speed breaker near Nehru Layout was never marked with paint and is causing accidents.,17.412154,78.547012,Roads Department
+C0035,The footpath next to the road in Sai Nagar is cracked and people keep tripping.,17.474914,78.484951,Roads Department
+C0036,"There is a major water pipe leak on the street in Silver Oaks, water is being wasted.",17.446794,78.547723,Water Department
+C0037,The water coming from the tap in Ashok Colony looks dirty and smells bad.,17.3868,78.515968,Water Department
+C0038,A water tank near Sai Nagar is overflowing and flooding the street.,17.477229,78.488619,Water Department
+C0039,The water valve near Unity Enclave is broken and water keeps leaking onto the road.,17.442705,78.577626,Water Department
+C0040,"Sewage is overflowing onto the street near Silver Oaks, it is a health hazard.",17.447208,78.548524,Water Department
+C0041,Low water pressure has been a problem in Vijay Nagar for over a week.,17.384405,78.604052,Water Department
+C0042,"Sewage is overflowing onto the street near Sai Nagar, it is a health hazard.",17.474091,78.485182,Water Department
+C0043,No water supply has been received in Vivekananda Nagar for the past three days.,17.445008,78.515866,Water Department
+C0044,A water tank near Industrial Estate is overflowing and flooding the street.,17.477408,78.548167,Water Department
+C0045,No water supply has been received in Om Shanti Colony for the past three days.,17.413653,78.608821,Water Department
+C0046,Low water pressure has been a problem in Lotus Enclave for over a week.,17.384211,78.544951,Water Department
+C0047,"There is a major water pipe leak on the street in New Township, water is being wasted.",17.473376,78.576089,Water Department
+C0048,Drainage water is mixing with drinking water supply lines near Housing Board Colony.,17.477533,78.519448,Water Department
+C0049,A water tank near Nehru Layout is overflowing and flooding the street.,17.412301,78.544719,Water Department
+C0050,A water tank near New Township is overflowing and flooding the street.,17.476808,78.577417,Water Department
+C0051,"Sewage is overflowing onto the street near New Township, it is a health hazard.",17.472277,78.579596,Water Department
+C0052,The water coming from the tap in Sector 12 looks dirty and smells bad.,17.383092,78.575948,Water Department
+C0053,The water valve near Sai Nagar is broken and water keeps leaking onto the road.,17.476931,78.48557,Water Department
+C0054,The water valve near Housing Board Colony is broken and water keeps leaking onto the road.,17.472168,78.517724,Water Department
+C0055,The water coming from the tap in Sai Nagar looks dirty and smells bad.,17.472616,78.484007,Water Department
+C0056,Low water pressure has been a problem in Sector 12 for over a week.,17.386411,78.574896,Water Department
+C0057,Drainage water is mixing with drinking water supply lines near Lotus Enclave.,17.387545,78.543842,Water Department
+C0058,No water supply has been received in Krishna Nagar for the past three days.,17.416601,78.57502,Water Department
+C0059,No water supply has been received in Riverside Layout for the past three days.,17.476299,78.609004,Water Department
+C0060,A water tank near Sector 12 is overflowing and flooding the street.,17.384643,78.577188,Water Department
+C0061,Low water pressure has been a problem in Silver Heights for over a week.,17.412167,78.515073,Water Department
+C0062,A water tank near Sunrise Colony is overflowing and flooding the street.,17.417642,78.488424,Water Department
+C0063,A water tank near Lotus Enclave is overflowing and flooding the street.,17.387633,78.549601,Water Department
+C0064,"Sewage is overflowing onto the street near Riverside Layout, it is a health hazard.",17.472842,78.603963,Water Department
+C0065,The water valve near Nehru Layout is broken and water keeps leaking onto the road.,17.417515,78.54534,Water Department
+C0066,"Sewage is overflowing onto the street near Vijay Nagar, it is a health hazard.",17.384491,78.608,Water Department
+C0067,A water tank near Krishna Nagar is overflowing and flooding the street.,17.413226,78.575642,Water Department
+C0068,Drainage water is mixing with drinking water supply lines near Unity Enclave.,17.44604,78.576508,Water Department
+C0069,Drainage water is mixing with drinking water supply lines near Om Shanti Colony.,17.413111,78.609129,Water Department
+C0070,No water supply has been received in Ashok Colony for the past three days.,17.384825,78.514723,Water Department
+C0071,"A street light pole near New Township has exposed wires, it looks very unsafe.",17.476646,78.574531,Electricity Department
+C0072,An electric pole near Unity Enclave is leaning dangerously after the storm.,17.445313,78.579594,Electricity Department
+C0073,There has been a power cut in Sunrise Colony since this morning with no update.,17.412847,78.484068,Electricity Department
+C0074,There has been a power cut in Krishna Nagar since this morning with no update.,17.414301,78.578483,Electricity Department
+C0075,There has been a power cut in Gandhi Nagar since this morning with no update.,17.38368,78.48954,Electricity Department
+C0076,The transformer near Silver Oaks is making a loud buzzing noise and sparking.,17.44782,78.544147,Electricity Department
+C0077,An electric pole near Nehru Layout is leaning dangerously after the storm.,17.415194,78.545048,Electricity Department
+C0078,Frequent voltage fluctuations in Ashok Colony are damaging home appliances.,17.385865,78.515962,Electricity Department
+C0079,An electric pole near Krishna Nagar is leaning dangerously after the storm.,17.414548,78.579175,Electricity Department
+C0080,There has been a power cut in Old Market Area since this morning with no update.,17.446191,78.608294,Electricity Department
+C0081,Power supply in Model Colony keeps tripping every evening during peak hours.,17.446623,78.488194,Electricity Department
+C0082,Street lights in Sai Nagar have not been working for the last ten days.,17.472594,78.488009,Electricity Department
+C0083,Street lights in Gandhi Nagar have not been working for the last ten days.,17.386078,78.487013,Electricity Department
+C0084,An electric pole near Vivekananda Nagar is leaning dangerously after the storm.,17.445854,78.519671,Electricity Department
+C0085,Power supply in Sunrise Colony keeps tripping every evening during peak hours.,17.415453,78.484609,Electricity Department
+C0086,The transformer near Old Market Area is making a loud buzzing noise and sparking.,17.443067,78.609172,Electricity Department
+C0087,There has been a power cut in Om Shanti Colony since this morning with no update.,17.413783,78.606851,Electricity Department
+C0088,There has been a power cut in Lotus Enclave since this morning with no update.,17.38207,78.544658,Electricity Department
+C0089,The transformer near Om Shanti Colony is making a loud buzzing noise and sparking.,17.416467,78.608703,Electricity Department
+C0090,Street lights in Vivekananda Nagar have not been working for the last ten days.,17.44297,78.517636,Electricity Department
+C0091,"A street light pole near Vijay Nagar has exposed wires, it looks very unsafe.",17.38609,78.604988,Electricity Department
+C0092,There has been a power cut in Ashok Colony since this morning with no update.,17.38348,78.513946,Electricity Department
+C0093,Street lights in Krishna Nagar have not been working for the last ten days.,17.413855,78.574211,Electricity Department
+C0094,Frequent voltage fluctuations in Silver Oaks are damaging home appliances.,17.443234,78.548402,Electricity Department
+C0095,Power supply in Krishna Nagar keeps tripping every evening during peak hours.,17.415312,78.575381,Electricity Department
+C0096,Street lights in Model Colony have not been working for the last ten days.,17.44422,78.484762,Electricity Department
+C0097,The transformer near Industrial Estate is making a loud buzzing noise and sparking.,17.47652,78.549139,Electricity Department
+C0098,Power supply in New Township keeps tripping every evening during peak hours.,17.477987,78.575442,Electricity Department
+C0099,Street lights in Housing Board Colony have not been working for the last ten days.,17.472216,78.519556,Electricity Department
+C0100,Frequent voltage fluctuations in Riverside Layout are damaging home appliances.,17.476975,78.606801,Electricity Department
+C0101,An electric pole near Sector 12 is leaning dangerously after the storm.,17.386282,78.578021,Electricity Department
+C0102,"A street light pole near Riverside Layout has exposed wires, it looks very unsafe.",17.474418,78.604656,Electricity Department
+C0103,The transformer near Nehru Layout is making a loud buzzing noise and sparking.,17.413705,78.545089,Electricity Department
+C0104,"A street light pole near Nehru Layout has exposed wires, it looks very unsafe.",17.412043,78.544492,Electricity Department
+C0105,Power supply in Sai Nagar keeps tripping every evening during peak hours.,17.472564,78.484253,Electricity Department
+C0106,Illegal dumping of waste is happening on the empty plot near Sunrise Colony.,17.417233,78.486744,Municipal Department
+C0107,The community waste bin in Unity Enclave was damaged and needs replacement.,17.444695,78.575098,Municipal Department
+C0108,The drainage system in Vivekananda Nagar is blocked and causing a bad smell.,17.44369,78.515094,Municipal Department
+C0109,The drainage system in Riverside Layout is blocked and causing a bad smell.,17.475919,78.603815,Municipal Department
+C0110,Illegal dumping of waste is happening on the empty plot near Sector 12.,17.387969,78.577529,Municipal Department
+C0111,Garbage has not been collected in Riverside Layout for several days and it is piling up.,17.476429,78.605362,Municipal Department
+C0112,The community waste bin in Sunrise Colony was damaged and needs replacement.,17.414416,78.486587,Municipal Department
+C0113,The drainage system in Sai Nagar is blocked and causing a bad smell.,17.477101,78.484497,Municipal Department
+C0114,The drainage system in Ashok Colony is blocked and causing a bad smell.,17.382179,78.516853,Municipal Department
+C0115,The public dustbin near Industrial Estate is overflowing and attracting flies.,17.472815,78.545347,Municipal Department
+C0116,The community waste bin in Om Shanti Colony was damaged and needs replacement.,17.417822,78.608968,Municipal Department
+C0117,The public dustbin near Sunrise Colony is overflowing and attracting flies.,17.413038,78.486811,Municipal Department
+C0118,The community waste bin in Lotus Enclave was damaged and needs replacement.,17.387107,78.544068,Municipal Department
+C0119,Illegal dumping of waste is happening on the empty plot near Om Shanti Colony.,17.415937,78.604809,Municipal Department
+C0120,Garbage has not been collected in Silver Heights for several days and it is piling up.,17.415406,78.515351,Municipal Department
+C0121,The public dustbin near Krishna Nagar is overflowing and attracting flies.,17.417297,78.57967,Municipal Department
+C0122,The community waste bin in Gandhi Nagar was damaged and needs replacement.,17.385823,78.488687,Municipal Department
+C0123,Garbage has not been collected in Unity Enclave for several days and it is piling up.,17.447101,78.578647,Municipal Department
+C0124,The drainage system in Lotus Enclave is blocked and causing a bad smell.,17.387875,78.548765,Municipal Department
+C0125,Garbage has not been collected in Lotus Enclave for several days and it is piling up.,17.384237,78.545845,Municipal Department
+C0126,The drainage system in Industrial Estate is blocked and causing a bad smell.,17.473544,78.546169,Municipal Department
+C0127,Illegal dumping of waste is happening on the empty plot near Lotus Enclave.,17.385306,78.545453,Municipal Department
+C0128,Illegal dumping of waste is happening on the empty plot near Sai Nagar.,17.474009,78.488046,Municipal Department
+C0129,Garbage has not been collected in Vijay Nagar for several days and it is piling up.,17.383285,78.607492,Municipal Department
+C0130,The public dustbin near Nehru Layout is overflowing and attracting flies.,17.413743,78.54676,Municipal Department
+C0131,The public dustbin near Lotus Enclave is overflowing and attracting flies.,17.383164,78.546328,Municipal Department
+C0132,The public dustbin near New Township is overflowing and attracting flies.,17.473557,78.578561,Municipal Department
+C0133,The drainage system in Vijay Nagar is blocked and causing a bad smell.,17.383317,78.605025,Municipal Department
+C0134,Garbage has not been collected in Housing Board Colony for several days and it is piling up.,17.473038,78.516631,Municipal Department
+C0135,The public dustbin near Silver Oaks is overflowing and attracting flies.,17.442376,78.547237,Municipal Department
+C0136,The drainage system in Gandhi Nagar is blocked and causing a bad smell.,17.384222,78.488746,Municipal Department
+C0137,The community waste bin in Housing Board Colony was damaged and needs replacement.,17.476409,78.515994,Municipal Department
+C0138,Illegal dumping of waste is happening on the empty plot near Housing Board Colony.,17.477239,78.513934,Municipal Department
+C0139,The community waste bin in Silver Heights was damaged and needs replacement.,17.413905,78.515386,Municipal Department
+C0140,The public dustbin near Gandhi Nagar is overflowing and attracting flies.,17.383559,78.485153,Municipal Department
+C0141,The playground equipment in the park near Sai Nagar is broken and unsafe for kids.,17.475832,78.485437,Parks Department
+C0142,Garden fencing at the park in Vivekananda Nagar is damaged and animals are entering.,17.444113,78.516569,Parks Department
+C0143,The park near Lotus Enclave does not have proper lighting in the evening.,17.386608,78.549226,Parks Department
+C0144,The playground equipment in the park near Vivekananda Nagar is broken and unsafe for kids.,17.447951,78.51501,Parks Department
+C0145,The park in Sai Nagar has overgrown grass and is not being maintained.,17.47648,78.48623,Parks Department
+C0146,The park in Vijay Nagar has overgrown grass and is not being maintained.,17.385156,78.605828,Parks Department
+C0147,The park in Gandhi Nagar has overgrown grass and is not being maintained.,17.386079,78.485454,Parks Department
+C0148,The park near Om Shanti Colony does not have proper lighting in the evening.,17.416615,78.60731,Parks Department
+C0149,The playground equipment in the park near Vijay Nagar is broken and unsafe for kids.,17.384497,78.607713,Parks Department
+C0150,Garden fencing at the park in Om Shanti Colony is damaged and animals are entering.,17.417053,78.603742,Parks Department
+C0151,The playground equipment in the park near Sector 12 is broken and unsafe for kids.,17.38456,78.578552,Parks Department
+C0152,Garden fencing at the park in Model Colony is damaged and animals are entering.,17.447268,78.488409,Parks Department
+C0153,The park near Krishna Nagar does not have proper lighting in the evening.,17.414356,78.579513,Parks Department
+C0154,The park near Housing Board Colony does not have proper lighting in the evening.,17.476814,78.516179,Parks Department
+C0155,The walking track in the park near Industrial Estate has cracks and puddles after rain.,17.473675,78.548242,Parks Department
+C0156,The playground equipment in the park near Silver Oaks is broken and unsafe for kids.,17.444298,78.548863,Parks Department
+C0157,The playground equipment in the park near Sunrise Colony is broken and unsafe for kids.,17.4146,78.489615,Parks Department
+C0158,The park in Silver Oaks has overgrown grass and is not being maintained.,17.444256,78.547716,Parks Department
+C0159,The playground equipment in the park near Silver Heights is broken and unsafe for kids.,17.417579,78.516955,Parks Department
+C0160,The playground equipment in the park near Ashok Colony is broken and unsafe for kids.,17.386085,78.514263,Parks Department
+C0161,The park in Sunrise Colony has overgrown grass and is not being maintained.,17.416462,78.485989,Parks Department
+C0162,The playground equipment in the park near Old Market Area is broken and unsafe for kids.,17.444954,78.606346,Parks Department
+C0163,The playground equipment in the park near Model Colony is broken and unsafe for kids.,17.445974,78.486902,Parks Department
+C0164,Benches in the park near Housing Board Colony are broken and some are missing.,17.473298,78.517244,Parks Department
+C0165,The park near Sunrise Colony does not have proper lighting in the evening.,17.414506,78.488883,Parks Department
+C0166,Garden fencing at the park in Riverside Layout is damaged and animals are entering.,17.476015,78.608442,Parks Department
+C0167,The walking track in the park near Old Market Area has cracks and puddles after rain.,17.442214,78.608723,Parks Department
+C0168,The park near Sector 12 does not have proper lighting in the evening.,17.384946,78.575043,Parks Department
+C0169,The walking track in the park near Silver Oaks has cracks and puddles after rain.,17.446396,78.545589,Parks Department
+C0170,The park near Vivekananda Nagar does not have proper lighting in the evening.,17.446296,78.515213,Parks Department
+C0171,Construction work near Old Market Area is happening without any safety barriers.,17.444367,78.608497,Building Department
+C0172,Construction work near Sai Nagar is happening without any safety barriers.,17.476052,78.486416,Building Department
+C0173,An old building near Gandhi Nagar looks unsafe and its wall is cracking.,17.386488,78.487039,Building Department
+C0174,Construction work near Sector 12 is happening without any safety barriers.,17.384254,78.579109,Building Department
+C0175,A building under construction in Silver Oaks does not seem to follow approved plans.,17.446841,78.549676,Building Department
+C0176,A building under construction in Om Shanti Colony does not seem to follow approved plans.,17.417018,78.606801,Building Department
+C0177,A building under construction in New Township does not seem to follow approved plans.,17.477797,78.574475,Building Department
+C0178,An old building near Ashok Colony looks unsafe and its wall is cracking.,17.38586,78.516452,Building Department
+C0179,Scaffolding on a building in Vijay Nagar looks weak and could fall anytime.,17.383778,78.606806,Building Department
+C0180,Construction work near Housing Board Colony is happening without any safety barriers.,17.473711,78.517688,Building Department
+C0181,The compound wall of an abandoned building near Silver Heights has collapsed onto the footpath.,17.417909,78.517621,Building Department
+C0182,A building under construction in Housing Board Colony does not seem to follow approved plans.,17.47754,78.517244,Building Department
+C0183,Scaffolding on a building in Ashok Colony looks weak and could fall anytime.,17.385549,78.518537,Building Department
+C0184,An old building near Unity Enclave looks unsafe and its wall is cracking.,17.44478,78.574957,Building Department
+C0185,A building under construction in Nehru Layout does not seem to follow approved plans.,17.41518,78.546488,Building Department
+C0186,Toxic chemical fumes from a nearby factory are affecting people's health in Old Market Area.,17.445595,78.605044,Health Department
+C0187,Mosquito breeding is increasing near the stagnant water in Silver Oaks.,17.446644,78.546954,Health Department
+C0188,A viral infection is spreading rapidly among residents in Riverside Layout.,17.475258,78.604942,Health Department
+C0189,A viral infection is spreading rapidly among residents in Lotus Enclave.,17.385864,78.548096,Health Department
+C0190,A viral infection is spreading rapidly among residents in Ashok Colony.,17.38288,78.51391,Health Department
+C0191,There has been an outbreak of dengue fever cases reported in Vivekananda Nagar.,17.443523,78.518182,Health Department
+C0192,A viral infection is spreading rapidly among residents in Industrial Estate.,17.475163,78.545063,Health Department
+C0193,The local health center in Sector 12 is often closed during working hours.,17.387184,78.577917,Health Department
+C0194,Mosquito breeding is increasing near the stagnant water in Nehru Layout.,17.417853,78.549609,Health Department
+C0195,There has been an outbreak of dengue fever cases reported in Om Shanti Colony.,17.413075,78.606965,Health Department
+C0196,We would like to request a community meeting to discuss local issues in Ashok Colony.,17.383732,78.515007,General
+C0197,We would like to request a community meeting to discuss local issues in Om Shanti Colony.,17.416606,78.607034,General
+C0198,We would like to request a community meeting to discuss local issues in Housing Board Colony.,17.477434,78.516135,General
+C0199,There is a lot of noise from loudspeakers late at night in Vivekananda Nagar and residents want it addressed.,17.447795,78.51651,General
+C0200,There is a lot of noise from loudspeakers late at night in New Township and residents want it addressed.,17.472353,78.574925,General
+

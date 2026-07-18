@@ -1,0 +1,22 @@
+CLASSIFICATION REPORT
+======================================================================
+Generated: 2026-07-18T08:42:04.776Z
+Total samples: 200
+Overall Accuracy: 96.50%
+
+Department                 Precision      Recall    F1-Score   Support
+----------------------------------------------------------------------
+Roads Department              1.0000      1.0000      1.0000        35
+Water Department              1.0000      0.8571      0.9231        35
+Electricity Department        1.0000      1.0000      1.0000        35
+Municipal Department          0.8333      1.0000      0.9091        35
+Parks Department              1.0000      1.0000      1.0000        30
+Building Department           1.0000      1.0000      1.0000        15
+Health Department             1.0000      0.8000      0.8889        10
+General                       1.0000      1.0000      1.0000         5
+----------------------------------------------------------------------
+Macro Average                 0.9792      0.9571      0.9651       200
+Weighted Average              0.9708      0.9650      0.9651       200
+
+Overall Accuracy: 193/200 = 96.50%
+======================================================================
